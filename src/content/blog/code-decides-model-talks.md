@@ -1,9 +1,9 @@
 ---
 title: "Code decides. The model talks."
 description: "The rule for AI inside a product: AI understands and writes language, code makes the decisions."
-date: 2026-10-04
+date: 2026-12-15
 tags: ["AI in products"]
-draft: true
+draft: false
 ---
 The best rule I know for AI inside a product is four words long.
 
