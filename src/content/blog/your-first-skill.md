@@ -8,7 +8,7 @@ draft: true
 
 Most of us have a way of doing one part of the job really well. And it lives only in our head.
 
-AI coding agents can now load small instruction files called skills. A skill tells the agent how to do one kind of job, and it loads only when that job comes up.
+A skill is how you get it out. It's a short instruction file that tells an AI agent how to do one kind of job, and it loads only when that job comes up. Claude Code, Cursor, GitHub Copilot and most other coding agents now read the same format, so you write it once and it works across tools.
 
 So write yours down.
 How you want a bug report written.

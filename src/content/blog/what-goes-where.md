@@ -21,9 +21,13 @@ A Claude Code project has a few places, and each one has a job. Here's what goes
 
 **agents/.** Helpers with one job, their own tools and their own model. They work apart from the main conversation and report back. Don't make one for work the main agent already does fine.
 
-**Hooks, in settings.json.** Checks that always run before or after an action, and can block it. A script sitting in a folder does nothing by itself. It runs only if the settings file lists it.
+**Hooks, in settings.json.** Checks that always run before or after an action, and can block it. A script sitting in a folder does nothing by itself. It runs only if the settings file lists it. The same file holds permissions: what the agent may do without asking you.
 
-**.mcp.json.** Connections to your tools: GitHub, a database, a browser. This file is shared with the team, so keys and passwords stay out of it.
+**.mcp.json.** Connections to your tools: GitHub, a database, a browser. This file is shared with the team, so keys and passwords stay out of it. Put them in environment variables.
+
+**Your own files.** CLAUDE.local.md and settings.local.json are for you only. They stay on your machine and never reach the team. Your personal habits go there, not in the shared files.
+
+**Plugins.** Once a setup works, a plugin packs its skills, agents, hooks and connections so another team can install it in one step. Not your first try. Pack it once it works for you.
 
 If you remember one thing: when something must always happen, don't write it as a rule. Make it a hook.
 
