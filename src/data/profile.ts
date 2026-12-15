@@ -14,7 +14,6 @@ export const person = {
   linkedin: 'https://www.linkedin.com/in/ds-dmytro-shved/',
   github: 'https://github.com/ShvedDmytro',
   cvFile: '/Dmytro-Shved-CV.pdf',
-  playbookFile: '/ai-coding-playbook.pdf',
 };
 
 // Follows the LinkedIn About.
@@ -163,8 +162,3 @@ export const languages = [
   { name: 'Ukrainian', level: 'native' },
   { name: 'English', level: 'advanced' },
 ];
-
-export const playbook = {
-  title: 'The AI Coding Playbook',
-  text: 'How to work with AI coding agents like a team, not a genie. Clear tasks, checking the results, fixing causes instead of symptoms, reviews that must prove their findings, and the red flags that tell you to stop. 15 pages, plain words.',
-};
